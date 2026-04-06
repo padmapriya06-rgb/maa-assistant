@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+.app-container {
+  display: flex;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  overflow: hidden;
+}
+
+/* Left Side - Avatar Section */
+.avatar-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  background: linear-gradient(180deg, rgba(102, 126, 234, 0.95) 0%, rgba(118, 75, 162, 0.95) 100%);
+  border-right: 3px solid rgba(255, 255, 255, 0.2);
+  box-shadow: inset -10px 0 30px rgba(0, 0, 0, 0.1);
+  overflow-y: auto;
+}
+
+.avatar-header {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 20px;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.avatar-status {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.9);
+  margin-top: 20px;
+  text-align: center;
+  font-weight: 500;
+  animation: pulse-text 1.5s infinite;
+}
+
+@keyframes pulse-text {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+/* Right Side - Chat Section */
+.chat-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: white;
+  box-shadow: -5px 0 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.chat-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.chat-header h2 {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.tagline {
+  font-size: 13px;
+  opacity: 0.9;
+  font-weight: 300;
+}
+
+.thinking {
+  padding: 10px 20px;
+  text-align: center;
+  color: #667eea;
+  font-size: 14px;
+  font-weight: 500;
+  background: rgba(102, 126, 234, 0.05);
+  border-top: 1px solid rgba(102, 126, 234, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .app-container {
+    flex-direction: column;
+  }
+
+  .avatar-section {
+    border-right: none;
+    border-bottom: 3px solid rgba(255, 255, 255, 0.2);
+    padding: 30px;
+    min-height: 300px;
+  }
+
+  .chat-section {
+    flex: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .avatar-header {
+    font-size: 22px;
+  }
+
+  .avatar-section {
+    padding: 20px;
+    min-height: 250px;
+  }
+
+  .chat-header h2 {
+    font-size: 20px;
+  }
+}

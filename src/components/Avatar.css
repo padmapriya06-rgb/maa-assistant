@@ -1,0 +1,35 @@
+.avatar-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px 0;
+  position: relative;
+}
+
+.avatar-svg {
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.15));
+  transition: all 0.3s ease;
+  max-width: 100%;
+  height: auto;
+}
+
+.avatar-svg.speaking {
+  filter: drop-shadow(0 0 20px rgba(255, 192, 203, 0.8));
+  animation: glow 1.5s infinite ease-in-out;
+}
+
+@keyframes glow {
+  0%, 100% {
+    filter: drop-shadow(0 0 20px rgba(255, 192, 203, 0.6));
+  }
+  50% {
+    filter: drop-shadow(0 0 30px rgba(255, 192, 203, 0.9));
+  }
+}
+
+@media (max-width: 768px) {
+  .avatar-svg {
+    width: 180px;
+    height: auto;
+  }
+}
